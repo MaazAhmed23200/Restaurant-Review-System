@@ -1,0 +1,40 @@
+.review-card {
+  background: #f9fafb;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.review-card h4 {
+  margin-bottom: 10px;
+}
+
+.review-select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.review-input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.review-btn {
+  width: 100%;
+  padding: 8px;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.review-btn:hover {
+  background-color: #fb8c00;
+}
